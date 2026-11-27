@@ -1,306 +1,131 @@
-/* =========================
-   ESTILS GENERALS
-   ========================= */
+* { box-sizing: border-box; }
 
-html, body {
-    height: 100%;
-    margin: 0;
-    font-family: "Helvetica Neue", Arial, sans-serif;
-    background: #fff8a4;
+body {
+  margin: 0;
+  background: #ff0;
+  font: 16px "Times New Roman", serif;
 }
 
 .container {
-    max-width: 1200px;
-    margin: 0 auto;
-    background: #a09a9a;
-    box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  max-width: 1000px;
+  margin: auto;
+  background: #eee;
 }
 
-
-/* =========================
-   CAPÇALERA
-   ========================= */
-
-.header-bg {
-    background: #333;
-    padding-top: 4px;
-}
-
+.header-bg, .topbar, .topnav { background: #666; }
 .topbar {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-bottom: 18px solid #e6e6e6;
-    background: #525252;
-    color: #fff;
-    padding: 10px 16px;
-    min-height: 40px;
+  min-height: 74px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-bottom: 15px solid #eee;
 }
-
-
-/* =========================
-   NAVEGACIÓ
-   ========================= */
+.logo { display: block; max-width: 100%; max-height: 60px; }
 
 .topnav {
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    padding: 10px 16px;
-    background: #3b3b3b;
-    color: #ffe;
-    font-size: 15px;
-    font-weight: 700;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 22px;
+  padding: 8px;
 }
+.topnav a { color: #fc0; text-decoration: none; }
+.topnav a:hover { color: white; text-decoration: underline; }
 
-.topnav a {
-    color: #ffcc00;
-    text-decoration: none;
+.article { padding: 15px; background: #eee; }
+.article h1, .section-title {
+  margin: 0 0 12px;
+  color: #28758a;
+  font-size: 22px;
 }
-
-a:hover {
-    color: #b45700;
-    text-decoration: underline;
-}
-
-
-/* =========================
-   CONTINGUT GENERAL
-   ========================= */
-
-.article {
-    padding: 30px 40px;
-    background: #e8e6e6;
-}
-
-.article h1 {
-    margin: 6px 0 20px;
-    color: #0b4b6f;
-    font-size: 30px;
-}
-
-p {
-    margin-bottom: 15px;
-    color: #222;
-    line-height: 1.5;
-}
-
+.article h2 { margin: 18px 0 8px; font-size: 17px; }
+p, .article ul, .article ol { margin: 8px 0; line-height: 1.15; }
 .lead {
-    margin: 8px 0 14px;
-    padding-bottom: 15px;
-    border-bottom: 1px solid #ccc;
-    color: #222;
-    font-family: "Helvetica Neue", Arial, sans-serif;
-    font-weight: 400;
-    line-height: 1.5;
+  margin: 0 0 8px;
+  padding-bottom: 14px;
+  border-bottom: 2px solid #777;
+  font-weight: bold;
 }
-
-blockquote {
-    margin: 15px 0;
-    padding-left: 15px;
-    border-left: 5px solid #ffcc00;
-}
-
-
-/* =========================
-   HISTÒRIA I XARXES SOCIALS
-   ========================= */
+.article a { color: #28758a; }
+.article a:hover { color: #b45700; }
 
 .meta {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    margin-bottom: 14px;
-    padding: 5px 0;
-    color: #666;
-    font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0 10px;
+  border-bottom: 2px solid #777;
 }
-
-.social-links {
-    display: inline-flex;
-    gap: 6px;
-    margin-left: 0;
-}
-
-
-
+.social-links { display: inline-flex; gap: 6px; }
+.social-icon { display: block; width: 16px; height: 16px; }
 .main-image {
-    display: block;
-    width: 100%;
-    max-width: 100%;
-    margin: 12px auto;
-    border: 2px solid #bbb;
-    border-radius: 0;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  display: block;
+  width: 100%;
+  max-width: 525px;
+  height: auto;
+  margin: 6px auto 12px;
 }
-
-
-/* =========================
-   PEU DE PÀGINA
-   ========================= */
+iframe { display: block; max-width: 100%; border: 0; margin: 12px 0; }
 
 .banner {
-    margin-top: 0;
-    padding: 14px;
-    border-top: 1px solid #7a3fb2;
-    background: #7a3fb2;
-    color: #fff;
-    text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 16px;
+  background: #9850b5;
+  text-align: center;
 }
+.foo { width: auto; height: 80px; }
+.foo-extra { width: auto; height: 100px; }
+.legal-info { margin: 10px 0; text-align: center; font-size: 10px; }
 
-.banner p {
-    margin-bottom: 5px;
-    color: #fff;
-    font-size: 12px;
-}
+.arcs-layout { display: flex; align-items: flex-start; gap: 35px; }
 
-.banner a {
-    color: #fff;
-    text-decoration: underline;
-}
+.arcs-list { flex: 2; }
 
-.footer-img {
-    position: absolute;
-    bottom: 0;
-    height: 80px;
-    margin-bottom: 6px;
-}
+.arc-block { margin-bottom: 18px; }
 
-.legal-info {
-    margin: 10px 0;
-    color: #666;
-    text-align: center;
-    font-size: 10px;
-}
+.arc-block h2 { display: flex; align-items: center; gap: 8px; color: #28758a; }
 
+.arc-block h2 img { width: 20px; height: 20px; }
 
-/* =========================
-   PÀGINA D'ARCS
-   ========================= */
+.arc-block ol { margin-left: 25px; }
 
-.arcs-layout {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 35px;
-    margin-top: 0;
-}
+.arcs-images { display: flex; flex: 1.4; flex-direction: column; gap: 18px; }
 
-.arcs-list {
-    flex: 2;
-}
+.arcs-images img { display: block; max-width: 100%; height: auto; }
 
-.arc-block {
-    margin-bottom: 18px;
-}
+.character-list { margin-bottom: 24px; padding-left: 20px; }
 
-.arc-block h2 {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    margin: 10px 0;
-    color: #0b4b6f;
-    font-size: 20px;
-}
+.character-card { margin-bottom: 24px; padding: 12px; border-bottom: 1px solid #ccc; }
 
-.arc-block h2 img {
-    width: 20px;
-    height: 20px;
-}
+.character-card h3 { margin: 0 0 8px; color: #28758a; }
 
-.arc-block ol {
-    margin-left: 25px;
-    font-size: 15px;
-    line-height: 1.5;
-}
+.character-card p { margin-bottom: 12px; }
+
+.character-image { display: block; max-width: 180px; height: auto; margin: 12px auto; }
 
 .arcs-images {
-    display: flex;
-    flex: 1.4;
-    flex-direction: column;
-    gap: 18px;
-    margin-top: 0;
+  display: flex;
+  flex: 1.4;
+  justify-content: center;
+  padding-top: 400px;
 }
 
 .arcs-images img {
-    align-self: center;
-    width: 115%;
-    max-width: 115%;
-    border: 2px solid #999;
-    border-radius: 0;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  width: 750px;
+  max-width: none;
+  height: auto;
 }
 
-
-/* =========================
-   PÀGINA DE PERSONATGES
-   ========================= */
-
-.character-list {
-    margin: 0 0 20px;
-    padding-left: 20px;
-    list-style: disc;
-}
-
-.character-list li {
-    margin-bottom: 10px;
-}
-
-.character-list a {
-    color: #ffcc00;
-    text-decoration: none;
-}
-
-.character-list a:hover {
-    text-decoration: underline;
-}
-
-.character-card {
-    margin-bottom: 30px;
-    padding: 15px;
-    border-bottom: 1px solid #eee;
-}
-
-.character-card:last-child {
-    border-bottom: none;
-}
-
-.character-card h3 {
-    margin: 0 0 8px;
-    color: #0b4b6f;
-    font-size: 18px;
-}
-
-.character-card p {
-    margin: 0 0 15px;
-    line-height: 1.4;
-}
-
-.character-image {
+.article a.more-button {
     display: block;
-    max-width: 150px;
-    height: auto;
-    margin: 10px auto;
-    border: 2px solid #999;
-    border-radius: 0;
-    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  background: #666;
+  color: white;
+  text-align: center;
+  text-decoration: none;
 }
-
-.more-button {
-    display: block;
-    width: 100%;
-    margin-top: 10px;
-    padding: 8px 12px;
-    border: none;
-    background: #666;
-    color: #fff;
-    text-align: center;
-    text-decoration: none;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.more-button:hover {
-    background: #444;
-}
-
+.article a.more-button:hover { background: #444; }
